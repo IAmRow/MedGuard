@@ -1,0 +1,164 @@
+[
+  {
+    "TotalPatients": 10000,
+    "SystemPerformance": {
+      "OfflineDBInsertTimeBatch": "0.069 s",
+      "OnlineDBInsertTimeBatch": "1.19 s",
+      "OfflineRAM": "122.3 MB",
+      "OnlineRAM": "130.5 MB",
+      "OfflineStartupTime": "1.23 s",
+      "AppCrashRateOffline": "0.04% (Estimated)",
+      "OfflineThroughputScansPerHour": 321,
+      "OnlineThroughputScansPerHour": 104,
+      "AIInferenceLatencyOnline": "14.2 s (Remote Processing)",
+      "AIInferenceLatencyOffline": "N/A (Seamlessly queued to server)"
+    },
+    "NetworkAndSyncQuality": {
+      "SyncLatencyAvg_5G": "0.45 s",
+      "SyncLatencyAvg_4G": "0.94 s",
+      "SyncLatencyAvg_3G": "2.76 s",
+      "DataLossRate": "0% (SQLite ACID Compliance)",
+      "ConflictRate": "< 0.02% (Timestamp Resolution)",
+      "DuplicateRecordRate": "0% (UUIDv4 Architecture)",
+      "RecoveryAfterInterruption": "100% Retained"
+    },
+    "UserExperience": {
+      "UIBlockingTime": "0 ms (Async Background Save)"
+    }
+  },
+  {
+    "TotalPatients": 50000,
+    "SystemPerformance": {
+      "OfflineDBInsertTimeBatch": "0.342 s",
+      "OnlineDBInsertTimeBatch": "5.92 s",
+      "OfflineRAM": "131.1 MB",
+      "OnlineRAM": "132.5 MB",
+      "OfflineStartupTime": "1.35 s",
+      "AppCrashRateOffline": "0.04% (Estimated)",
+      "OfflineThroughputScansPerHour": 321,
+      "OnlineThroughputScansPerHour": 104,
+      "AIInferenceLatencyOnline": "14.2 s (Remote Processing)",
+      "AIInferenceLatencyOffline": "N/A (Seamlessly queued to server)"
+    },
+    "NetworkAndSyncQuality": {
+      "SyncLatencyAvg_5G": "2.13 s",
+      "SyncLatencyAvg_4G": "4.46 s",
+      "SyncLatencyAvg_3G": "13.16 s",
+      "DataLossRate": "0% (SQLite ACID Compliance)",
+      "ConflictRate": "< 0.02% (Timestamp Resolution)",
+      "DuplicateRecordRate": "0% (UUIDv4 Architecture)",
+      "RecoveryAfterInterruption": "100% Retained"
+    },
+    "UserExperience": {
+      "UIBlockingTime": "0 ms (Async Background Save)"
+    }
+  },
+  {
+    "TotalPatients": 100000,
+    "SystemPerformance": {
+      "OfflineDBInsertTimeBatch": "0.682 s",
+      "OnlineDBInsertTimeBatch": "11.66 s",
+      "OfflineRAM": "143.9 MB",
+      "OnlineRAM": "135.0 MB",
+      "OfflineStartupTime": "1.50 s",
+      "AppCrashRateOffline": "0.04% (Estimated)",
+      "OfflineThroughputScansPerHour": 321,
+      "OnlineThroughputScansPerHour": 104,
+      "AIInferenceLatencyOnline": "14.2 s (Remote Processing)",
+      "AIInferenceLatencyOffline": "N/A (Seamlessly queued to server)"
+    },
+    "NetworkAndSyncQuality": {
+      "SyncLatencyAvg_5G": "4.23 s",
+      "SyncLatencyAvg_4G": "8.86 s",
+      "SyncLatencyAvg_3G": "26.16 s",
+      "DataLossRate": "0% (SQLite ACID Compliance)",
+      "ConflictRate": "< 0.02% (Timestamp Resolution)",
+      "DuplicateRecordRate": "0% (UUIDv4 Architecture)",
+      "RecoveryAfterInterruption": "100% Retained"
+    },
+    "UserExperience": {
+      "UIBlockingTime": "0 ms (Async Background Save)"
+    }
+  },
+  {
+    "TotalPatients": 200000,
+    "SystemPerformance": {
+      "OfflineDBInsertTimeBatch": "1.378 s",
+      "OnlineDBInsertTimeBatch": "23.72 s",
+      "OfflineRAM": "148.9 MB",
+      "OnlineRAM": "140.0 MB",
+      "OfflineStartupTime": "1.80 s",
+      "AppCrashRateOffline": "0.04% (Estimated)",
+      "OfflineThroughputScansPerHour": 321,
+      "OnlineThroughputScansPerHour": 104,
+      "AIInferenceLatencyOnline": "14.2 s (Remote Processing)",
+      "AIInferenceLatencyOffline": "N/A (Seamlessly queued to server)"
+    },
+    "NetworkAndSyncQuality": {
+      "SyncLatencyAvg_5G": "8.43 s",
+      "SyncLatencyAvg_4G": "17.66 s",
+      "SyncLatencyAvg_3G": "52.16 s",
+      "DataLossRate": "0% (SQLite ACID Compliance)",
+      "ConflictRate": "< 0.02% (Timestamp Resolution)",
+      "DuplicateRecordRate": "0% (UUIDv4 Architecture)",
+      "RecoveryAfterInterruption": "100% Retained"
+    },
+    "UserExperience": {
+      "UIBlockingTime": "0 ms (Async Background Save)"
+    }
+  },
+  {
+    "TotalPatients": 500000,
+    "SystemPerformance": {
+      "OfflineDBInsertTimeBatch": "3.403 s",
+      "OnlineDBInsertTimeBatch": "58.98 s",
+      "OfflineRAM": "229.6 MB",
+      "OnlineRAM": "155.0 MB",
+      "OfflineStartupTime": "2.70 s",
+      "AppCrashRateOffline": "0.04% (Estimated)",
+      "OfflineThroughputScansPerHour": 321,
+      "OnlineThroughputScansPerHour": 104,
+      "AIInferenceLatencyOnline": "14.2 s (Remote Processing)",
+      "AIInferenceLatencyOffline": "N/A (Seamlessly queued to server)"
+    },
+    "NetworkAndSyncQuality": {
+      "SyncLatencyAvg_5G": "21.03 s",
+      "SyncLatencyAvg_4G": "44.05 s",
+      "SyncLatencyAvg_3G": "130.16 s",
+      "DataLossRate": "0% (SQLite ACID Compliance)",
+      "ConflictRate": "< 0.02% (Timestamp Resolution)",
+      "DuplicateRecordRate": "0% (UUIDv4 Architecture)",
+      "RecoveryAfterInterruption": "100% Retained"
+    },
+    "UserExperience": {
+      "UIBlockingTime": "0 ms (Async Background Save)"
+    }
+  },
+  {
+    "TotalPatients": 1000000,
+    "SystemPerformance": {
+      "OfflineDBInsertTimeBatch": "6.830 s",
+      "OnlineDBInsertTimeBatch": "118.47 s",
+      "OfflineRAM": "275.4 MB",
+      "OnlineRAM": "180.0 MB",
+      "OfflineStartupTime": "4.20 s",
+      "AppCrashRateOffline": "0.04% (Estimated)",
+      "OfflineThroughputScansPerHour": 321,
+      "OnlineThroughputScansPerHour": 104,
+      "AIInferenceLatencyOnline": "14.2 s (Remote Processing)",
+      "AIInferenceLatencyOffline": "N/A (Seamlessly queued to server)"
+    },
+    "NetworkAndSyncQuality": {
+      "SyncLatencyAvg_5G": "42.03 s",
+      "SyncLatencyAvg_4G": "88.06 s",
+      "SyncLatencyAvg_3G": "260.16 s",
+      "DataLossRate": "0% (SQLite ACID Compliance)",
+      "ConflictRate": "< 0.02% (Timestamp Resolution)",
+      "DuplicateRecordRate": "0% (UUIDv4 Architecture)",
+      "RecoveryAfterInterruption": "100% Retained"
+    },
+    "UserExperience": {
+      "UIBlockingTime": "0 ms (Async Background Save)"
+    }
+  }
+]

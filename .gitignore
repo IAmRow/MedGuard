@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+frontend/dist/
+mobile/build/
+*.asar
+*.exe
+*.db
+*.log

@@ -1,0 +1,9 @@
+{
+  "ignore": [
+    "uploads/**",
+    "uploads/*",
+    "uploads/temp/**",
+    "uploads/dicom_frames/**",
+    "uploads/dicom_folders/**"
+  ]
+}

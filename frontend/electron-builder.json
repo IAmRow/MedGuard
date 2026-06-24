@@ -1,0 +1,38 @@
+{
+  "appId": "com.yourcompany.medical-platform",
+  "productName": "Medical Platform",
+  "directories": {
+    "output": "dist",
+    "buildResources": "build"
+  },
+  "files": [
+    "build/**/*",
+    "node_modules/**/*",
+    "package.json",
+    "public/electron.js",
+    "public/preload.js"
+  ],
+  "extraResources": [
+    {
+      "from": "build",
+      "to": "build",
+      "filter": ["**/*"]
+    }
+  ],
+  "mac": {
+    "target": ["dmg", "zip"],
+    "category": "public.app-category.medical"
+  },
+  "win": {
+    "target": ["nsis", "portable"],
+    "icon": "build/favicon.ico"
+  },
+  "linux": {
+    "target": ["AppImage", "deb"],
+    "category": "Medical"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true
+  }
+}
